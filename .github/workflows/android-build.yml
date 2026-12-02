@@ -315,7 +315,7 @@ jobs:
           DEST="$RUNNER_TEMP/$BUNDLE_ASSET"
           echo "Downloading $BUNDLE_ASSET from release $BUNDLE_TAG"
           gh release download "$BUNDLE_TAG" \
-            --repo "$GITHUB_REPOSITORY" \
+            --repo "LettuceAI/app" \
             --pattern "$BUNDLE_ASSET" \
             --output "$DEST" \
             --clobber
